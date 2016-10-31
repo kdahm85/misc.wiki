@@ -1,5 +1,5 @@
 ##### Create new branch
-```
+```sh
 gco -b ken/feature/x
 ggpush
 ```
@@ -16,6 +16,6 @@ gcmsg “Feature #X” .
 >> create pull request
 
 ##### Go back to develop branch
-```
+```sh
 gco develop 
 ```
