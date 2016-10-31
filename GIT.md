@@ -7,7 +7,7 @@ ggpush
 >> make code modification
 
 ##### Commit files
-```
+```sh
 gst
 git add “whatever here”
 gcmsg “Feature #X” .
