@@ -13,7 +13,8 @@ gcmsg “Feature #X” .
 # create pull request
 ```
 
-##### Go back to develop branch
+##### Go back to develop branch and pull
 ```sh
 gco develop 
+ggpull
 ```
