@@ -10,6 +10,7 @@ ggpush
 gst
 git add “whatever here”
 gcmsg “Feature #X” .
+ggpush
 # create pull request
 ```
 
